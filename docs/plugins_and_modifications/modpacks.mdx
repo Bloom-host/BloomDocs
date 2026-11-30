@@ -296,16 +296,15 @@ Your server pack is already a zip with the right files in it, so skip straight t
 
 A modpack has thousands of files, so it is much faster to upload one zip file than to upload them one by one.
 
-1. Download and install [7-Zip](https://www.7-zip.org/) if you do not have it. Please do not use the zip option built into Windows, because the panel often cannot open those zips.
-2. Select all the files and folders you are uploading.
-3. Right-click them, go to **7-Zip**, and choose **Add to "your folder name.zip"**.
+1. Inside the server pack folder, select the files and folders you picked above.
+2. Right-click the selection and create a zip using Windows File Explorer's built-in compression. If you use [7-Zip](https://www.7-zip.org/), choose **7-Zip** and then **Add to "your folder name.zip"**, as shown below.
 
 ![7-Zip menu with the Add to zip option selected](/plugins_and_modifications/serverpacks/compress_with_7zip.png)
 
 ### Upload and unzip
 
-1. Open the **File Manager** on the panel. Make sure you are in the first folder, the one with the `libraries` folder the panel made.
-2. Click **New**, choose **File upload** and pick your zip. You can also drag the zip from your computer and drop it onto the File Manager. A small **Uploads** window at the bottom shows how far along it is. A big modpack can take a few minutes.
+1. Open the **File Manager** in DuckPanel and go to **Home**. You should see the `libraries` folder the panel made in Step 3.
+2. To [upload your zip](/file-manager-controls#uploading-files-without-sftp), click **New**, choose **File upload** and pick the zip. You can also drag it from your computer and drop it onto the File Manager. A small **Uploads** window at the bottom shows how far along it is. A big modpack can take a few minutes.
 
 ![The New menu in the File Manager with File upload highlighted](/plugins_and_modifications/serverpacks/panel_file_upload.png)
 
@@ -315,13 +314,13 @@ A modpack has thousands of files, so it is much faster to upload one zip file th
 
 ![File Manager menu with the Unarchive option highlighted](/plugins_and_modifications/serverpacks/panel_unarchive.png)
 
-4. When it says **Finished unarchiving**, you should see your `mods` and `config` folders in the File Manager. You can now delete the zip.
+4. When it says **Finished unarchiving**, check **Home** for the pack's folders, such as `mods` and `config`. If they are there, you can delete the zip. If you see a folder named after your modpack instead, follow the steps below.
 
 ![The File Manager after unarchiving, showing the config, kubejs, mods and other modpack folders](/plugins_and_modifications/serverpacks/panel_after_unarchive.png)
 
 #### Are your files inside a folder?
 
-Sometimes the zip has a folder inside it. Then, instead of `mods` and `config`, you only see one new folder, usually named after your modpack. Your server cannot find the mods in there, so move them out:
+Your server cannot find the mods inside that extra folder. To [move its contents](/file-manager-controls#moving-files) into **Home**, follow these steps.
 
 ![The File Manager with the modpack files inside their own Zombie Invade 100 Days folder](/plugins_and_modifications/serverpacks/panel_nested_folder.png)
 
@@ -334,7 +333,7 @@ Sometimes the zip has a folder inside it. Then, instead of `mods` and `config`, 
 
 ![The Move window with home selected and the Move here button](/plugins_and_modifications/serverpacks/panel_move_dialog.png)
 
-4. Go back to **home**. Your `mods` and `config` folders are there now. Delete the empty folder and the zip.
+4. Wait for the move to finish, then go back to **home**. Check that your `mods` and `config` folders are there before deleting the empty folder and the zip.
 
 :::tip
 You can also upload with SFTP if you prefer. Our [SFTP guide](/sftp) shows you how.
@@ -441,7 +440,7 @@ You can change this on the **Startup** tab. Our [Java version guide](/java-versi
 
 This is usually caused by one of three things.
 
-**The zip was made with Windows.** Make it again with [7-Zip](https://www.7-zip.org/) like in Step 4.
+**The zip cannot be opened.** Try opening it on your computer. If it will not open, make a new zip from the original files using [7-Zip](https://www.7-zip.org/) as shown in Step 4.
 
 **Your server is out of disk space.** A modpack and its zip can take up a lot of space. Check your disk usage on the panel, and delete the zip once it has been unarchived. Deleted files stay in the **Recycle Bin** for 24 hours, so you may need to empty it to get the space back.
 
