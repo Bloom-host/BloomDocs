@@ -70,6 +70,7 @@ module.exports = {
             items: [
                 'running_a_server/updating', // How to update
                 'running_a_server/jars', // Explains the different server JAR file options
+                'running_a_server/forge-unix-args',
                 'running_a_server/optimization', // Server optimisation information
                 'running_a_server/world-reset',
                 'running_a_server/domain',
@@ -185,10 +186,6 @@ module.exports = {
                 },
                 {
                     type: 'doc',
-                    id: "plugins_and_modifications/serverpackcreator",
-                },                
-                {
-                    type: 'doc',
                     id: "plugins_and_modifications/mods-install", // Mods install guide for both Forge and Fabric and Neoforge
                 },
                 {
@@ -240,6 +237,7 @@ module.exports = {
                         'plugins_and_modifications/plugins/discordsrv', //Discord <-> Minecraft bridge
                         'plugins_and_modifications/plugins/essentialsx',
                         'plugins_and_modifications/plugins/griefprevention',
+                        'plugins_and_modifications/plugins/gsit',
                         'plugins_and_modifications/plugins/multiverse', //Bukkit multi-world manager
                         'plugins_and_modifications/plugins/papi', // PlaceholderAPI
                         'plugins_and_modifications/plugins/prism',
