@@ -1,0 +1,21 @@
+name: Lockfile
+
+# Fails when .github/workflows/actions.lock is out of step with the workflows,
+# or a locked commit no longer verifies upstream. Run `gh actions-lock` after
+# changing any `uses:` line.
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  lockfile:
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@v4.4.0
+        with:
+          persist-credentials: false
+      - uses: github/gh-actions-lock@verify/v0.5.1

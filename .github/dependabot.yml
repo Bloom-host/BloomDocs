@@ -1,0 +1,15 @@
+version: 2
+updates:
+  # Also regenerates .github/workflows/actions.lock in the same PR.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    # Let a release sit for a week before adopting it, so a compromised one is
+    # likely caught and yanked first.
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns:
+          - "*"
