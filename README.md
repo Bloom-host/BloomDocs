@@ -198,3 +198,4 @@ If your name is missing, please let us know on [Discord](https://bloom.host/disc
 - Amgelo (`amgelo563`)
 - ProGamingDk (`progamingdk`)
 - Swiftality (`swiftality`)
+- Tamz (`tamz_`)
