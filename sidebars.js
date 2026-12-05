@@ -217,10 +217,10 @@ module.exports = {
                         'plugins_and_modifications/multiplatform/litebans', // Bans and punishment manager (Spigot/Paper, BungeeCord, Velocity)
                         'plugins_and_modifications/multiplatform/luckperms', // Permissions (Bukkit/Spigot/Paper, BungeeCord, Sponge, Forge, Fabric, Nukkit, Velocity)
                         'plugins_and_modifications/multiplatform/plan', // Player Analytics, (Bukkit/Spigot/Paper, Sponge, Nukkit, Fabric)
+                        'plugins_and_modifications/multiplatform/servercore',// Server optimization mod (Forge, Fabric, Neoforge)
                         'plugins_and_modifications/multiplatform/simple-voice-chat', // Voice chat (Bukkit/Spigot/Paper, Forge, Fabric)
                         'plugins_and_modifications/multiplatform/squaremap', // Online map (Paper, Fabric, Sponge)
                         'plugins_and_modifications/multiplatform/worldedit', // World management (Bukkit, Forge, Fabric, Sponge)
-                        'plugins_and_modifications/multiplatform/servercore' // Server optimization mod (Forge, Fabric, Neoforge)
                     ]
                 },
 
@@ -228,41 +228,42 @@ module.exports = {
                     type: 'category',
                     label: "Plugins", // Bukkit/Spigot/Paper plugins
                     items: [ // Note: Chunky, LiteBans, LuckPerms and PLAN pages were moved to multiplatform category
+                        'plugins_and_modifications/plugins/AdvancedEnchantments',
+                        'plugins_and_modifications/plugins/ajLeaderboards',
                         'plugins_and_modifications/plugins/ajparkour', // ajParkour
                         'plugins_and_modifications/plugins/banannouncer', // announce bans in discord
                         'plugins_and_modifications/plugins/citizens2',
+                        'plugins_and_modifications/plugins/CMI',
                         'plugins_and_modifications/plugins/conditionalcommands',
                         'plugins_and_modifications/plugins/coreprotect',
                         'plugins_and_modifications/plugins/craftingstore',
+                        'plugins_and_modifications/plugins/denizen',
                         'plugins_and_modifications/plugins/discordsrv', //Discord <-> Minecraft bridge
                         'plugins_and_modifications/plugins/essentialsx',
+                        "plugins_and_modifications/plugins/fawe",
                         'plugins_and_modifications/plugins/griefprevention',
+                        'plugins_and_modifications/plugins/GrimAC',
                         'plugins_and_modifications/plugins/gsit',
                         'plugins_and_modifications/plugins/multiverse', //Bukkit multi-world manager
+                        'plugins_and_modifications/plugins/votifier', // Minecraft server vote site listener
+                        'plugins_and_modifications/plugins/oraxen',
                         'plugins_and_modifications/plugins/papi', // PlaceholderAPI
                         'plugins_and_modifications/plugins/prism',
+                        "plugins_and_modifications/install-proxy-plugin", // BungeeCord/Velocity proxy plugin install guide
                         'plugins_and_modifications/plugins/rtp',
                         'plugins_and_modifications/plugins/servernpc',
                         'plugins_and_modifications/plugins/spyglass',
+                        "plugins_and_modifications/plugins/TAB",
                         'plugins_and_modifications/plugins/tebex', // Minecraft server donation store integration, formerly known as BuyCraft
                         'plugins_and_modifications/plugins/topper',
                         'plugins_and_modifications/plugins/vault',
                         'plugins_and_modifications/plugins/venturechat', // Chat handler
-                        'plugins_and_modifications/plugins/viaversion',
-                        'plugins_and_modifications/plugins/votifier', // Minecraft server vote site listener
-                        'plugins_and_modifications/plugins/vulcan', // anticheat
-                        'plugins_and_modifications/plugins/GrimAC',
-                        'plugins_and_modifications/plugins/worldguard', //worldguard
-                        'plugins_and_modifications/plugins/oraxen',
-                        'plugins_and_modifications/plugins/denizen',
-                        'plugins_and_modifications/plugins/ajLeaderboards',
-                        'plugins_and_modifications/plugins/AdvancedEnchantments',
-                        'plugins_and_modifications/plugins/CMI',
-                        "plugins_and_modifications/install-proxy-plugin", // BungeeCord/Velocity proxy plugin install guide
-                        "plugins_and_modifications/plugins/TAB",
-                        "plugins_and_modifications/plugins/fawe",
                         'plugins_and_modifications/plugins/viabackwards',
-                        'plugins_and_modifications/plugins/viarewind',                        
+                        'plugins_and_modifications/plugins/viarewind',
+                        'plugins_and_modifications/plugins/viaversion',
+                        'plugins_and_modifications/plugins/voidgen', // Empty void world generator
+                        'plugins_and_modifications/plugins/vulcan', // anticheat
+                        'plugins_and_modifications/plugins/worldguard', //worldguard
                     ]
                 }
             ]

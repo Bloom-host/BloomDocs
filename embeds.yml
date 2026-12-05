@@ -85,7 +85,7 @@ billing:
 
     Please go to the support section of our billing area [located here](https://billing.bloom.host/supporttickets.php).
     Once signed in, please open a billing ticket requesting the change.
-  thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/docs_icon.png'
+  thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/billing_ticket.png'
   buttons:
     - style: link
@@ -119,7 +119,7 @@ voicechat:
       id: 'https://dev.bukkit.org/projects/simple-voice-chat'
     - style: link
       label: 'Docs'
-      id: 'https://docs.bloom.host/multiplatform/simple-voice-chat/'
+      id: 'https://docs.bloom.host/multiplatform/simple-voice-chat'
 
 demo:
   aliases: [ 'demopanel' ]
@@ -143,7 +143,7 @@ updating:
   title: '📜 How to update, change versions or change server jar'
   description: >
     Check out our comprehensive guide on how to update, change versions
-    or server jar [here](https://docs.bloom.host/running_a_server/updating).
+    or server jar [here](https://docs.bloom.host/updating).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/running_a_server/updating/1.png'
 
@@ -151,7 +151,7 @@ pingissues:
   title: ':warning: Bloom Docs - How to diagnose and fix ping issues'
   description: >
     Check out our comprehensive guide on how to diagnose and fix ping
-    issues [here](https://docs.bloom.host/extras/ping-issues/).
+    issues [here](https://docs.bloom.host/extras/ping-issues).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/G7k4om.png'
 
@@ -159,7 +159,7 @@ bungeeguard:
   title: ':warning: Bloom Docs - BungeeGuard'
   description: >
     Check out our comprehensive guide on BungeeGuard
-    [here](https://docs.bloom.host/waterfall/#setting-up-bungeeguard).
+    [here](https://docs.bloom.host/waterfall#setting-up-bungeeguard).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/ZvaY5o.png'
 
@@ -333,7 +333,7 @@ grafana:
     Setup Grafana, Prometheus, and UnifiedMetrics so you can have more
     stats about your minecraft server, which couldn't be done without our lovely
     server splitter :)
-    Guide located [here](https://docs.bloom.host/other-servers/grafana/).
+    Guide located [here](https://docs.bloom.host/other-servers/grafana).
   image: 'https://raw.githubusercontent.com/Cubxity/UnifiedMetrics/dev/0.3.x/.github/assets/grafana.png'
 
 logs:
@@ -472,7 +472,7 @@ velocity:
   fields:
     - title: 'Links'
       description: |+
-        • [Velocity](https://papermc.io/downloads#Velocity)
+        • [Velocity](https://papermc.io/downloads/velocity)
         • [GitHub Repository](https://github.com/PaperMC/Velocity)
       inline: false
 
@@ -484,9 +484,9 @@ security:
   fields:
     - title: 'Using BungeeCord/Waterfall'
       description: |+
-        ⚠️ Waterfall as of March 26th, 2024 is now considered End of Life and will not recieve updates going forward.
+        ⚠️ Waterfall as of March 26th, 2024 is now considered End of Life and will not receive updates going forward.
         It is currently recommended to migrate to [Velocity](https://docs.bloom.host/velocity) as soon as possible.
-        More information is available [on the PaperMC website](https://forums.papermc.io/threads/announcing-the-end-of-life-of-waterfall.1088/)
+        More information is available [on the PaperMC website](https://papermc.io/software/waterfall/)
 
 
         When using a proxy software such as BungeeCord or Waterfall, make sure:
@@ -520,7 +520,7 @@ details:
   title: '📜 Bloom Docs - Editing Account Details'
   description: |+
     Check out our comprehensive guide on editing your accounts' details
-    [here](https://docs.bloom.host/extras/account-details/).
+    [here](https://docs.bloom.host/extras/account-details).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
 
 welcome:
@@ -570,9 +570,9 @@ panelissues:
 waterfall:
   title: '⚠️ Waterfall - End of Life'
   description: >
-    Waterfall as of March 26th, 2024 is now considered End of Life and will not recieve updates going forward.
+    Waterfall as of March 26th, 2024 is now considered End of Life and will not receive updates going forward.
     It is currently recommended to migrate to [Velocity](https://docs.bloom.host/velocity) as soon as possible.
-    More information is available [on the PaperMC website](https://forums.papermc.io/threads/announcing-the-end-of-life-of-waterfall.1088/)
+    More information is available [on the PaperMC website](https://papermc.io/software/waterfall/)
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
 
 # Todo: this is really generic
@@ -611,7 +611,7 @@ importdatabase:
   title: '📜 Bloom Docs - How to import databases'
   description: |+
     Check out our comprehensive guide on how to import databases.
-    Details [here](https://docs.bloom.host/databases#importing-mysql-databases).
+    Details [here](https://docs.bloom.host/databases#importing-mysql-databases-through-the-panel).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://docs.bloom.host/assets/images/3-c203038839d42eb177a6608cf37bcae6.png'
 
@@ -623,7 +623,7 @@ panel:
   description: >
     Check out our showcase of the DuckPanel
     [here](https://Bloom.host/duck-panel) and our in-depth documentation of it
-    [here](https://docs.bloom.host/basic-controls/).
+    [here](https://docs.bloom.host/basic-controls).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/I5X0x8.png'
 
@@ -642,7 +642,7 @@ upgrade:
 
     **If you want to upgrade/downgrade a VPS or downgrade to a Minecraft Essentials plan open a Billing Ticket [here](https://billing.bloom.host/clientarea.php?action=services)**
 
-    Read more about how upgrades work [here](https://docs.bloom.host/billing/upgrades/#transfers).
+    Read more about how upgrades work [here](https://docs.bloom.host/billing/upgrades#transfers).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/upgrade.png'
   buttons:
@@ -719,7 +719,7 @@ database:
   title: '📜 Bloom Docs - MySQL'
   description: >
     Check out our comprehensive guide on MySQL databases
-    [here](https://docs.bloom.host/databases/).
+    [here](https://docs.bloom.host/databases).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/ZAYTsz.png'
 
@@ -745,7 +745,7 @@ split:
   title: '📜 Bloom Docs - Split Servers'
   description: >
     Check out our comprehensive guide on server splitting
-    [here](https://docs.bloom.host/split-server/).
+    [here](https://docs.bloom.host/split-server).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/xLXWBT.png'
 
@@ -757,7 +757,7 @@ filemanager:
   title: '📜 Bloom Docs - File Manager'
   description: >
     Check out our comprehensive guide on our built-in file manager
-    [here](https://docs.bloom.host/file-manager-controls/).
+    [here](https://docs.bloom.host/file-manager-controls).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/twkYen.png'
 
@@ -767,7 +767,7 @@ backup:
   title: '📜 Bloom Docs - Backups'
   description: >
     Check out our comprehensive guide on automatic and manual backups
-    [here](https://docs.bloom.host/backups/).
+    [here](https://docs.bloom.host/backups).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/8K5up1.png'
 
@@ -775,14 +775,14 @@ vnc:
   title: '📜 Bloom Docs - VNC'
   description: >
     Check out our comprehensive guide on how to connect via VNC
-    [here](https://docs.bloom.host/VPS/vnc/).
+    [here](https://docs.bloom.host/VPS/vnc).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
 
 2fa:
   title: '📜 Bloom Docs - 2-Factor Authentication'
   description: >
     Check out our comprehensive guide on how to protect your accounts
-    with 2FA [here](https://docs.bloom.host/2fa/).
+    with 2FA [here](https://docs.bloom.host/2fa).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/dpomnF.png'
 
@@ -802,8 +802,8 @@ jars:
   title: '📜 Bloom Docs - Server Jars'
   description: >
     Check out our comprehensive guide on picking the right server
-    software [here](https://docs.bloom.host/jars/).
-  thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/bloom.gif'
+    software [here](https://docs.bloom.host/jars).
+  thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/bloom.gif'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/NniDCP.png'
 
 clumsyloader:
@@ -818,7 +818,7 @@ clumsyloader:
   buttons:
     - style: link
       label: 'Open Docs'
-      id: 'https://docs.bloom.host/extras/clumsyloader/'
+      id: 'https://docs.bloom.host/extras/clumsyloader'
       emoji: '❔'
 
 whitelist:
@@ -827,11 +827,11 @@ whitelist:
   title: '📜 Bloom Docs - Whitelist'
   description: >
     Check out our comprehensive guide on using a whitelist
-    [here](https://docs.bloom.host/whitelist/)!
+    [here](https://docs.bloom.host/whitelist)!
   buttons:
     - style: link
       label: 'Open Docs'
-      id: 'https://docs.bloom.host/whitelist/'
+      id: 'https://docs.bloom.host/whitelist'
       emoji: '❔'
 
 internal:
@@ -844,11 +844,11 @@ internal:
   title: '📜 Bloom Docs - Internal Servers'
   description: >
     Check out our comprehensive guide on internal servers
-    [here](https://docs.bloom.host/internal-servers/)!
+    [here](https://docs.bloom.host/internal-servers)!
   buttons:
     - style: link
       label: 'Open Docs'
-      id: 'https://docs.bloom.host/internal-servers/'
+      id: 'https://docs.bloom.host/internal-servers'
       emoji: '❔'
 
 suspensions:
@@ -911,7 +911,7 @@ fabric:
   title: '📜 Bloom Docs - Fabric'
   description: >
     Check out our comprehensive guide on installing Fabric to your
-    server [here](https://docs.bloom.host/jars/).
+    server [here](https://docs.bloom.host/jars).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/cTEy1Q.png'
 
@@ -936,7 +936,7 @@ neoforge:
   title: '📜 Bloom Docs - NeoForge'
   description: >
     Check out our comprehensive guide on installing NeoForge to your
-    server [here](https://docs.bloom.host/jars/).
+    server [here](https://docs.bloom.host/jars).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/neoimage.png'
 
@@ -944,14 +944,14 @@ forge:
   title: '📜 Bloom Docs - Forge'
   description: >
     Check out our comprehensive guide on installing Forge to your
-    server [here](https://docs.bloom.host/jars/).
+    server [here](https://docs.bloom.host/jars).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/SylbcQ.png'
 
 gtnh:
   title: '📜 Bloom Docs - GTNH'
   description: >
-    Check out our guide to installing Gregtech: New Horizons [here](https://docs.bloom.host/gtnh/).
+    Check out our guide to installing Gregtech: New Horizons [here](https://docs.bloom.host/gtnh).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/plugins_and_modifications/gtnh/GTNH_icon.png'
 
 plugins:
@@ -963,7 +963,7 @@ plugins:
   title: '📜 Bloom Docs - Spigot Plugins'
   description: >
     Check out our comprehensive guide on installing Spigot Plugins
-    [here](https://docs.bloom.host/installing-plugins/).
+    [here](https://docs.bloom.host/installing-plugins).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/Y9KelU.png'
 
@@ -977,7 +977,7 @@ servermods:
   title: '📜 Bloom Docs - Server Mods'
   description: >
     Check out our comprehensive guide on installing Forge or Fabric
-    mods [here](https://docs.bloom.host/mods-install/).
+    mods [here](https://docs.bloom.host/mods-install).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/wHrhIR.png'
 
@@ -991,7 +991,7 @@ optimization:
   title: '📜 Bloom Docs - Server Optimizations'
   description: >
     Check out our comprehensive guide on server optimizations
-    [here](https://docs.bloom.host/optimization/).
+    [here](https://docs.bloom.host/optimization).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/FcHN3O.png'
 
@@ -1001,7 +1001,7 @@ domain:
   title: '📜 Bloom Docs - Domain'
   description: >
     Check out our comprehensive guide on connecting your server with
-    your domain [here](https://docs.bloom.host/domain/).
+    your domain [here](https://docs.bloom.host/domain).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/97nYMU.gif'
 
@@ -1013,7 +1013,7 @@ resourcepack:
   title: '📜 Bloom Docs - Server-Side Resourcepack'
   description: >
     Check out our comprehensive guide on installing a server-side
-    resourcepack [here](https://docs.bloom.host/resourcepack/).
+    resourcepack [here](https://docs.bloom.host/resourcepack).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/K3v1x4.png'
 
@@ -1033,7 +1033,7 @@ java:
 
     Minecraft > 26.1 **__won't start__** without Java 26 (or newer).
     
-    For more information on how to change your java version on the panel, please visit [here](https://docs.bloom.host/java-version/)
+    For more information on how to change your java version on the panel, please visit [here](https://docs.bloom.host/java-version)
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/java.png'
 
 emergencyrestore:
@@ -1061,7 +1061,7 @@ datapack:
   title: '📜 Bloom Docs - Datapacks'
   description: >
     Check out our comprehensive guide on installing datapacks to your
-    server [here](https://docs.bloom.host/datapacks/).
+    server [here](https://docs.bloom.host/datapacks).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/Qryijp.png'
 
@@ -1087,7 +1087,7 @@ timings:
     More information is available [here](https://github.com/PaperMC/Paper/discussions/10565).
 
     Check out our comprehensive guide on creating a timings report to
-    debug TPS issues on your server [here](https://docs.bloom.host/timings/).
+    debug TPS issues on your server [here](https://docs.bloom.host/timings).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/ZX46Vs.png'
 
@@ -1096,7 +1096,7 @@ spark:
   slash-command: true
   title: '📜 Bloom Docs - Spark'
   description: >
-    *Check out our comprehensive guide on creating a Spark profiler to debug TPS issues on your server [here](https://docs.bloom.host/spark/).*
+    *Check out our comprehensive guide on creating a Spark profiler to debug TPS issues on your server [here](https://docs.bloom.host/spark).*
   footer: 'BloomBot - Bloom.host'
   footer-icon: '%guildicon%'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/running_a_server/spark/1.png'
@@ -1123,7 +1123,7 @@ motd:
   title: '📜 Bloom Docs - MOTD'
   description: >
     Check out our comprehensive guide on how to change your server's
-    message of the day [here](https://docs.bloom.host/motd/).
+    message of the day [here](https://docs.bloom.host/motd).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/swkTMA.png'
 
@@ -1134,7 +1134,7 @@ reset:
   title: '📜 Bloom Docs - World Reset'
   description: >
     Check out our comprehensive guide on how to reset your world
-    [here](https://docs.bloom.host/world-reset/).
+    [here](https://docs.bloom.host/world-reset).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/dCHgqO.gif'
 
@@ -1148,7 +1148,7 @@ caddy:
 
     As Caddy is an unsupported server split, staff can help if it fails to install, but not with configuring Caddy or your site. For that, you can ask for community help in <#737803938430189678>!
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
-  image: 'https://caddyserver.com/resources/images/caddy-open-graph.jpg'
+  image: 'https://caddyserver.com/resources/images/open-graph-square.png'
 
 ark:
   title: '📜 Bloom Docs - How to create an ARK: Survival Evolved server'
@@ -1164,7 +1164,7 @@ plan:
   title: '📜 Bloom Docs - Plan'
   description: >
     Check out our comprehensive guide on how to install Plan - Player
-    Analytics [here](https://docs.bloom.host/multiplatform/plan/).
+    Analytics [here](https://docs.bloom.host/multiplatform/plan).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
 
 icon:
@@ -1172,11 +1172,12 @@ icon:
   aliases: [ 'favicon', 'servericon', 'serverfavicon' ]
   description: >
     Check out our comprehensive guide on how to add a favicon to your
-    server [here](https://docs.bloom.host/icon/).
+    server [here](https://docs.bloom.host/icon).
   thumbnail: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/tY6IAF.png'
   image: 'https://raw.githubusercontent.com/Bloom-host/BloomDocs/master/static/discord/swkTMA.png'
 
 codes:
+  slash-command: true
   aliases:
     - 'promo'
     - 'coupon'
