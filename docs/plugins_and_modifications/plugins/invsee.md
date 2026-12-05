@@ -89,7 +89,9 @@ For groups that can also move items:
 
 ```text
 /lp group <group> permission set invseeplusplus.edit true
-``` If one group inherits from another (for example `admin` inherits from `mod`), it gets that group's permissions too, so you only need to set them once.
+```
+
+If one group inherits from another (for example `admin` inherits from `mod`), it gets that group's permissions too, so you only need to set them once.
 
 **Just one player?** Use `/lp user <name> permission set invseeplusplus.view true` instead. The player needs to have joined your server at least once.
 

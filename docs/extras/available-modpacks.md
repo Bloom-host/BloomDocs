@@ -20,7 +20,7 @@ Bloom's system automatically checks for Modpack updates every 4 hours. Modpack u
 
 If the one-click installer doesn't have the latest version of a modpack, either the system hasn't processed the update yet, or the new version failed our tests. In that case, we may need to update the modpack manually, or wait for the developer to release a fixed version on CurseForge.
 
-Our modpack installer has over 10,000+ CurseForge modpacks, including FTB modpacks, that you can install with just one click. New modpacks are added automatically. If a modpack you want is missing, you can request it (see below).
+Our modpack installer has over 10,000 CurseForge modpacks, including FTB modpacks, that you can install with just one click. New modpacks are added automatically. If a modpack you want is missing, you can request it (see below).
 
 ---
 

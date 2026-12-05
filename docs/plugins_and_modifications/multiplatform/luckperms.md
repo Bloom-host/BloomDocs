@@ -34,7 +34,7 @@ LuckPerms works on Paper, Spigot, Purpur, Forge, NeoForge, Fabric, Velocity, Bun
 | Group | A set of permissions you can give to many players at once. |
 | `default` group | Every player is in this group automatically. Give it the permissions all players should have. |
 | Parent | A group a player or another group belongs to. A group gets all permissions of its parents (this is also called inheriting). If `admin` has `mod` as a parent, admins get every mod permission too. |
-| `true` / `false` | `true` gives a permission. `false` blocks it, even if another group gives it. Most of the time you only need `true`, and `unset` (see [Step 4](#step-4-give-your-groups-permissions)) to remove one you added by mistake. |
+| `true` / `false` | `true` gives a permission. `false` takes it away, even if a parent group gives it. Most of the time you only need `true`, and `unset` (see [Step 4](#step-4-give-your-groups-permissions)) to remove one you added by mistake. |
 
 ---
 
@@ -87,7 +87,9 @@ LuckPerms only knows players who have joined your server at least once. Join you
 
 ### Step 1. Give yourself access
 
-When LuckPerms is first installed, nobody can use its commands, not even operators. To give yourself full access, type this in the **console**, using your exact Minecraft name instead of `Steve`. Copy the whole line:
+On Paper, Spigot and Purpur, operators can already use LuckPerms commands, so if you are an operator you can skip this step. On Forge, NeoForge and Fabric, nobody can use them at first, not even operators.
+
+To give yourself full access, type this in the **console**, using your exact Minecraft name instead of `Steve`. Copy the whole line:
 
 ```text
 lp user Steve permission set luckperms.* true
@@ -200,7 +202,7 @@ If you skipped the trust step, the button at the top right says **Save** instead
 
 ## Troubleshooting
 
-**LuckPerms commands don't work for you.** Nobody can use them at first, even operators. Do [Step 1](#step-1-give-yourself-access) from the console.
+**LuckPerms commands don't work for you.** If you are not an operator, or your server runs Forge, NeoForge or Fabric, you need to do [Step 1](#step-1-give-yourself-access) from the console first.
 
 **The console says "A user for ... could not be found".** That player hasn't joined your server yet, or the name is spelled differently. Ask them to join once, then try again.
 
