@@ -244,6 +244,7 @@ module.exports = {
                         'plugins_and_modifications/plugins/griefprevention',
                         'plugins_and_modifications/plugins/GrimAC',
                         'plugins_and_modifications/plugins/gsit',
+                        'plugins_and_modifications/plugins/invsee', // View and edit player inventories and ender chests
                         'plugins_and_modifications/plugins/multiverse', //Bukkit multi-world manager
                         'plugins_and_modifications/plugins/votifier', // Minecraft server vote site listener
                         'plugins_and_modifications/plugins/oraxen',

@@ -29,7 +29,7 @@ Download a [VoidGen release](https://github.com/NicoNekoDev/VoidGen/releases) co
 
 1. Open your server's **Console** in the Bloom panel and click **Stop**.
 2. Open the **File Manager** and [upload](/file-manager-controls#uploading-files-without-sftp) the `.jar` file to your server's `plugins` folder.
-3. Start your server to load the plugin.
+3. Start your server. When it has finished starting, type `plugins` in the console. `VoidGen` should be in the list, in green.
 
 If you need more help, check out our [plugin installation guide](/installing-plugins).
 
@@ -74,7 +74,25 @@ worlds:
     generator: VoidGen
 ```
 
-Replace `world` with the name from `level-name`. If your file already has a `worlds:` section, add your world underneath it instead of creating another section. Use spaces for indentation.
+Replace `world` with the name from `level-name`. Use spaces for indentation, not tabs.
+
+If your file already has a `worlds:` section, add your world underneath it instead of creating a second one. For example, if it looks like this:
+
+```yaml
+worlds:
+  lobby:
+    generator: SomeOtherGenerator
+```
+
+Change it to this:
+
+```yaml
+worlds:
+  lobby:
+    generator: SomeOtherGenerator
+  world:
+    generator: VoidGen
+```
 
 Save your changes before starting the server.
 

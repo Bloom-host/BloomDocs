@@ -14,22 +14,24 @@ keywords:
 
 Hello Bloomers! 👋
 
-This document will show you a list of Modpacks available in Bloom's One-Click Modpack Installer. We also explain you how to request a modpack. 
+This document will show you a list of Modpacks available in Bloom's One-Click Modpack Installer. We also explain how to request a modpack.
 
 Bloom's system automatically checks for Modpack updates every 4 hours. Modpack updates will show up after panel cache is cleared one hour after the modpack is updated.
 
-If Bloom's one-click modpack installer doesn't have the latest version of a modpack is either because the system hasn't processed the upgrade or because the system failed to test the updated version of the modpack, in which case we may need to update the modpack manually or wait for the developer to push a fixed version to CurseForge.
+If the one-click installer doesn't have the latest version of a modpack, either the system hasn't processed the update yet, or the new version failed our tests. In that case, we may need to update the modpack manually, or wait for the developer to release a fixed version on CurseForge.
 
-Our modpack installer has the top 100 multiplayer modpacks on CurseForge, it also has FTB Modpacks and a curated list of modpacks. The system currently has more than 150+ modpacks that are available to be installed with just one click. We are working on adding more modpacks to the installer. If you have a modpack that you want to add to the installer, please contact us.
+Our modpack installer has over 10,000+ CurseForge modpacks, including FTB modpacks, that you can install with just one click. New modpacks are added automatically. If a modpack you want is missing, you can request it (see below).
 
 ---
 
 ## How to request a modpack
-To request a modpack make sure that the modpack has a server pack under the "Files" tab in the CurseForge page and that the modpack is a Forge modpack and not a Fabric one (We currently only support Forge Modpacks).
+We can add CurseForge modpacks that use Forge, NeoForge or Fabric. The modpack needs a server pack under the **Files** tab on its CurseForge page.
 
-Grab the link to the Modpack CurseForge page and make a suggestion on our [Discord server](https://discord.gg/bloom).
+Modrinth modpacks are not supported by the one-click installer yet. You can still install one yourself by following our [Installing Modpacks guide](/modpacks).
 
-To create a suggestion go to the [#bot-commands](https://discord.gg/pTUkQ2Dmbw) channel of our [Discord server](https://discord.gg/bloom) and type !suggest (suggestion goes here), make sure that you include the link to the modpack.
+Grab the link to the modpack's CurseForge page and make a suggestion on our [Discord server](https://discord.gg/bloom).
+
+To create a suggestion, go to the [#bot-commands](https://discord.gg/pTUkQ2Dmbw) channel of our [Discord server](https://discord.gg/bloom) and type `/suggestion create`, followed by your suggestion. Make sure you include the link to the modpack.
 
 ## Modpacks currently available listed on our website (list is updated automatically and is in alphabetical order)
 

@@ -234,6 +234,10 @@ The loader build is not always shown on the download page. To find it, open the 
 | `fabric-server-launch.jar` | Fabric. Open `fabric-server-launcher.properties` with Notepad to see the versions |
 | `variables.txt` (made by ServerPackCreator) | Open it with Notepad. It lists all three |
 
+To check a folder like `libraries/net/minecraftforge/forge`, open the `libraries` folder, then `net`, then `minecraftforge`, then `forge`. The folder inside is named after the versions you need.
+
+If you can't find any of these, ask in our [Discord server](https://bloom.host/discord) and tell us the name of your modpack.
+
 :::tip
 For NeoForge, the build number also tells you the Minecraft version. Build `21.1.209` is for Minecraft 1.21.1, and build `20.4.237` is for Minecraft 1.20.4.
 :::
@@ -244,6 +248,8 @@ For NeoForge, the build number also tells you the Minecraft version. Build `21.1
 
 :::danger
 This step deletes **everything** on your server, including your worlds. If there is anything on the server you want to keep, [make a backup](/backups) first.
+
+The reinstall is needed because files from your old server software, like an old `server.jar` or `plugins` folder, can stop the modpack from starting.
 :::
 
 1. Go to the [Minecraft panel](https://mc.bloom.host), select your server, and open the **Settings** tab on the left.
@@ -296,10 +302,12 @@ Your server pack is already a zip with the right files in it, so skip straight t
 
 A modpack has thousands of files, so it is much faster to upload one zip file than to upload them one by one.
 
-1. Inside the server pack folder, select the files and folders you picked above.
+1. Open the server pack folder and select the files and folders you picked above. Press `Ctrl` + `A` to select everything, then hold `Ctrl` and click any files from the **Do not upload** table to unselect them.
 2. Right-click the selection and create a zip using Windows File Explorer's built-in compression. If you use [7-Zip](https://www.7-zip.org/), choose **7-Zip** and then **Add to "your folder name.zip"**, as shown below.
 
 ![7-Zip menu with the Add to zip option selected](/plugins_and_modifications/serverpacks/compress_with_7zip.png)
+
+3. Open the zip to check it. You should see folders like `mods` and `config` straight away. If you only see one folder named after your modpack, you zipped the folder itself instead of what is inside it. Make the zip again from inside the folder.
 
 ### Upload and unzip
 
