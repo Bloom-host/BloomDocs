@@ -32,10 +32,10 @@ This area lets you edit any details about your account from payment methods to e
 
 ### Discord Linking
 
-You can connect your Discord account to your billing login. When you open a ticket in our Discord, our staff will then
-see the services you own or have access to, and we can confirm it's really you when you ask for help. We never show your
-name or other private details in Discord. Please note that any significant changes to your server will still require
-opening a billing ticket as confirmation.
+You can connect your Discord account to your billing login. When you open a ticket in our Discord, it will then show your
+email address and the services you own or have access to, and we can confirm it's really you when you ask for help. Your
+name, address and payment details are never shown in Discord. Please note that any significant changes to your server
+will still require opening a billing ticket as confirmation.
 
 While logged in to the Billing Portal, head to the [Discord Account](https://billing.bloom.host/user/profile#discord-account)
 section of your profile and click **Connect Discord**.
