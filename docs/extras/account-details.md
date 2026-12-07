@@ -72,3 +72,13 @@ Simply edit any details that you need. Once you have completed a section, click 
 changes needed.
 
 ![Main DuckPanel account tab](/extras/account_details/5.png)
+
+### Linking Discord On The Panel
+
+If you only have a DuckPanel account, for example because someone invited you to help on their server there, you can
+link your Discord account on the panel instead, so our staff see the servers you have access to. On the My Account tab,
+click **Link account** next to Discord account under Security & connections, which redirects you to Discord's
+authorization site in the same way.
+
+If the Billing Portal made your DuckPanel account, the panel sends you to [connect Discord in billing](#discord-linking)
+instead.
