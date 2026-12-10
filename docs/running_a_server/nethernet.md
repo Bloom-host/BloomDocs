@@ -4,7 +4,7 @@ title: NetherNet
 slug: /nethernet
 hide_table_of_contents: false
 sidebar_label: NetherNet
-description: Using NetherNet with supported GeyserMC, Bedrock Dedicated Server and Axolotl-PM installs.
+description: Using NetherNet with supported GeyserMC, Bedrock Dedicated Server and Bedrock - PocketmineMP installs.
 keywords:
   - Minecraft
   - Bedrock
