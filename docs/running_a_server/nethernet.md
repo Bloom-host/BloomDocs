@@ -4,7 +4,7 @@ title: NetherNet
 slug: /nethernet
 hide_table_of_contents: false
 sidebar_label: NetherNet
-description: Using NetherNet with supported GeyserMC and Bedrock Dedicated Server installs.
+description: Using NetherNet with supported GeyserMC, Bedrock Dedicated Server and Axolotl-PM installs.
 keywords:
   - Minecraft
   - Bedrock
@@ -13,12 +13,14 @@ keywords:
   - Geyser
   - Bedrock Dedicated Server
   - BDS
+  - Axolotl-PM
+  - PocketMine
 ---
 Starting with **Minecraft: Bedrock Edition 26.60**, Bedrock players no longer connect to servers over RakNet, the networking protocol Bedrock has used until now. 
 
 Instead, every Bedrock server has to support **NetherNet**, the new connection method Mojang has been rolling out since version 26.40. 
 
-This page covers how NetherNet works on supported Bedrock Dedicated Server and GeyserMC installs.
+This page covers how NetherNet works on supported Bedrock Dedicated Server, GeyserMC and Bedrock - PocketmineMP installs.
 
 :::warning
 
@@ -31,16 +33,17 @@ This page covers how NetherNet works on supported Bedrock Dedicated Server and G
 
 ## Supported Server Types
 
-NetherNet is supported on two of our Bedrock server types:
+NetherNet is supported on three of our Bedrock server types:
 
 - [**Bedrock - Vanilla**](#bedrock-dedicated-server): Bedrock Dedicated Server, Mojang's official server software
 - [**Bedrock - GeyserMC**](#geysermc): [GeyserMC](/multiplatform/geysermc), which lets Bedrock players join a Java Edition server
+- [**Bedrock - PocketmineMP**](#bedrock---pocketminemp): [Axolotl-PM](https://axolotl-pm.org), a fork of PocketMine-MP that runs PocketMine plugins
 
 To switch your server to one of them:
 
 1. Open your server in the [DuckPanel](https://mc.bloom.host) and go to the **Settings** tab of the server.
 2. Under **Change Server Type**, set the **Server Category** to `Minecraft`.
-3. Pick **Bedrock - Vanilla** or **Bedrock - GeyserMC** as the **Server Type**.
+3. Pick **Bedrock - Vanilla**, **Bedrock - GeyserMC** or **Bedrock - PocketmineMP** as the **Server Type**.
 4. The files will automatically be downloaded. Note that file configurations are only applied before the first boot.
 
 ![Change Server Type in the Settings tab, with the Bedrock server types listed](/running_a_server/nethernet/1.png)
@@ -92,9 +95,62 @@ bedrock:
     advertise-addresses: ['<your-server-public-ip>']
 ```
 
-Replace `<your-server-public-ip>` with your server's IP address, which the [Ports & Connections](/ports-and-connections) tab shows next to each port.
+Replace `<your-server-public-ip>` with your server's IP address, which the [Ports & Connections](/ports-and-connections) tab shows next to each port. Enter only the IP, such as `203.0.113.25`, without the port.
 
 For general Geyser plugin setup, see our [GeyserMC guide](/multiplatform/geysermc).
+
+---
+
+## Bedrock - PocketmineMP
+
+The **Bedrock - PocketmineMP** server type supports NetherNet, but it isn't set up automatically. Until you configure it, Bedrock players can't connect.
+
+It needs two ports:
+
+- **The primary port** (`19132` in the example below), with **TCP** and **UDP** open.
+- **A second port**, such as `19133`, with **UDP** open.
+
+### Setting It Up
+
+1. Open the [Ports & Connections](/ports-and-connections#opening-a-port) tab and press **Open Port** to add the second port. Make sure **UDP** is open on it. If you get a different port than the one you asked for, use that port number below instead of `19133`.
+2. Open `pocketmine.yml` in the **File Manager** and find the `transport` section.
+3. If the `transport` section is missing, or doesn't have `ice-udp-mux`, `port-range` and `advertise-addresses` under `nethernet`, your `pocketmine.yml` is from an older version:
+   1. Rename it to `pocketmine.yml.old`.
+   2. Restart the server, so a new `pocketmine.yml` is created with the new settings.
+   3. Copy any settings you changed from `pocketmine.yml.old` into the new file.
+4. Update the `transport` section as shown below, then restart the server.
+
+```yaml title="pocketmine.yml"
+transport:
+  # Run RakNet and NetherNet at the same time
+  name: raknet,nethernet
+  nethernet:
+    # All players share one UDP socket, so a single port is enough
+    ice-udp-mux: true
+    # The second port. It can't be the primary port, which RakNet
+    # and the server list query already use
+    port-range: [19133, 19133]
+    # The server's public IP, without a port
+    advertise-addresses:
+      - <your-server-public-ip>
+```
+
+- `name` must include nethernet.
+- `port-range` contains the second port you opened in the **Ports & Connections** tab, written twice, such as `[19133, 19133]` in the example above.
+- Replace `<your-server-public-ip>` with your server's IP address, which the [Ports & Connections](/ports-and-connections) tab shows next to each port. Enter only the IP, such as `203.0.113.25`, without the port.
+
+:::tip
+
+For more detail in the console when players can't connect, set the debug level to `2` in `pocketmine.yml`:
+
+```yaml title="pocketmine.yml"
+debug:
+  level: 2
+```
+
+:::
+
+For more help, see Axolotl-PM's [NetherNet common issues](https://axolotl-pm.org/docs/faq/connecting/nethernet-common-issues#peer-did-not-open-both-data-channels-5-second-timeout-after-answer) page.
 
 ---
 
@@ -108,6 +164,7 @@ Our TLS proxy adds HTTPS in front of your server's signaling port. To use it, ad
 
 - **Bedrock - Vanilla**: the primary port (`19132` above)
 - **GeyserMC**: Geyser's port, such as `19132`
+- **Axolotl-PM**: the primary port (`19132` above), not the second UDP port
 
 With GeyserMC, Bedrock players need a domain or subdomain of their own. The one your Java players join with points straight at your server, so it can't also go through the TLS proxy.
 
@@ -162,4 +219,4 @@ For those curious about what happens under the hood:
 The server replies with the details needed to set up the connection.  
 The MOTD and player count shown in the server list are also fetched through signaling.
 - **Gameplay**: The game connection itself runs over **WebRTC**, which uses **UDP**.
-- **Ports**: The server needs a TCP port for signaling in addition to a UDP port for gameplay. Both BDS and GeyserMC support multiplexing, so one port number open on both TCP and UDP carries signaling and every player's gameplay.
+- **Ports**: The server needs a TCP port for signaling in addition to a UDP port for gameplay. Both BDS and GeyserMC support multiplexing, so one port number open on both TCP and UDP carries signaling and every player's gameplay. Axolotl-PM also multiplexes every player's gameplay onto one UDP port, but that has to be a second port, since RakNet and the server list query already use UDP on the primary port.
