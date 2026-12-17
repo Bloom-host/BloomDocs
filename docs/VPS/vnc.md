@@ -3,47 +3,67 @@ id: vnc
 title: Connecting via VNC
 hide_table_of_contents: true
 sidebar_label: Connecting via VNC
-description: This guide will show you how to connect to your VPS via VNC
+description: This guide will show you how to open the VNC console for your VPS from the VirtFusion panel.
 keywords:
   - VNC
   - VPS
+  - VirtFusion
+  - Console
   - Virtual Private Server
 ---
 
-Hey Bloomers! In this guide we will be going over how to connect to your VPS via VNC.
+Hey Bloomers! In this guide we will be going over how to connect to your VPS via VNC using our VirtFusion panel.
 
-## VNC Credentials
-
-First off, the VNC password is not the same as your root credentials by default. The VNC password you received on the first email after ordering the VPS is the password to be used when connecting to VNC using a VNC application installed on your computer. 
-
-When you use the HTML 5 VNC Client provided by our VPS control panel, the password is the same as your SSH password.
-
-Once you order a VPS from Bloom you receive an email titled "VPS Created", this emails contains both: the credentials to connect via SSH and the credentials to connect through VNC. The VNC credentials are located at the end of the email.
-
-If you forgot your VNC Password you can go to our [VPS Panel](https://VPS.bloom.host), sign in, select the VPS, click on the settings tab and then click on VNC Password. There you can change your VNC password.
-
-Keep in mind that you may need to shutdown and power back on your VPS for the VNC password change to take effect. To do this, click on the red power button at the top right of the panel, wait for the VPS to turn on and then click on the green start button to turn it back on.
+VNC gives you direct access to your VPS screen, just like plugging a monitor and keyboard into it. It's useful when SSH isn't working, for example after a firewall or network config change, or when you need to see the VPS while it boots.
 
 ---
 
-## How to connect to VNC via the panel using your SSH credentials
+## Opening the VNC console
 
-Our panel provides an HTML 5 VNC Client that you can use to connect to your VPS.
+Head over to our [VPS Panel](https://virt.bloom.host/dashboard), sign in, and select your VPS.
 
-To use the HTML 5 VNC Client, go to our [VPS Panel](https://VPS.bloom.host), sign in, select the VPS and click on the VNC button at the top right.
+Make sure you're on the **Overview** tab. In the box with your server's name, you'll see four icons. The VNC icon is the second one, the one that looks like a small terminal window (`>_`). Hovering over it shows a "VNC" tooltip.
 
-![VPS panel with the VNC button highlighted](/VPS/VNC/1.png)
+![VirtFusion Overview tab with an arrow pointing to the VNC icon](/VPS/VNC/1.png)
 
-Then click on the "Launch HTML 5 VNC Client"
+Click the VNC icon and the VNC console will open in a new window.
 
-![VPS panel showing the Launch HTML 5 VNC Client button](/VPS/VNC/2.png)
-
-After you launch the HTML 5 VNC Client, you will be prompted to put your SSH credentials. 
-
-:::important
-The default username is "root" and the password is the SSH password you received on your email or the one you changed it to. 
-
-Don't use your VNC credentials when using the HTML 5 VNC Client from our VPS Control Panel, you need to use the same credentials you use when connecting through SSH.
+:::tip Don't see the VNC icon?
+VNC may be disabled on your VPS. You can turn it on from the **Options** tab.
 :::
 
-Remember that it doesn't show the password or that you are typing, but it does work. Type your SSH password and press Enter. You should then be signed in to the VPS.
+---
+
+## Signing in
+
+Once the console loads, you'll see your VPS's login prompt.
+
+![VirtFusion VNC console with an arrow pointing to the login prompt](/VPS/VNC/2.png)
+
+1. Click inside the black console area so your keyboard input goes to the VPS.
+2. Type your SSH username and press Enter.
+3. Type your SSH password and press Enter.
+
+:::important
+Use the same password you use to connect through SSH.
+
+Linux doesn't show anything while you type a password, not even dots or asterisks. It still works, so type the password and press Enter.
+:::
+
+---
+
+## Pasting text into VNC
+
+VNC sends your key presses to the VPS one at a time, so the usual Ctrl+V paste won't work for long passwords or commands. Instead, use the built-in clipboard:
+
+![VirtFusion VNC clipboard panel with arrows pointing to the clipboard button, the text box and the Type button](/VPS/VNC/3.png)
+
+1. Click the **clipboard** button in the toolbar at the bottom of the console.
+2. Paste your text into the box that opens.
+3. Click **Type** to have it typed into the VPS for you.
+
+:::tip
+**Type** works everywhere, including the login prompt. **Send** only places the text on the VPS's own clipboard, so you'd still need to paste it there yourself, which a plain Linux console can't do.
+:::
+
+Once you're signed in, you can manage your VPS exactly like you would over SSH.
