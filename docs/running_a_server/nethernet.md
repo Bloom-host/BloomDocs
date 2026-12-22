@@ -196,7 +196,7 @@ For more details, see our [Ports & Connections guide](/ports-and-connections#pla
 Through the TLS proxy, Geyser sees our proxy's IP address as the address of every Bedrock player, so an antibot or a per-IP limit treats them all as one player. The proxy passes each player's real IP on, and Geyser reads it once it trusts the proxy:
 
 1. Update Geyser to its latest build. Older builds don't have this setting.
-2. Add our proxy's IP address to Geyser's `config.yml`:
+2. Add Bloom's Reverse Proxy IP to Geyser's `config.yml`:
 
    ```yaml title="config.yml"
    advanced:
@@ -207,7 +207,15 @@ Through the TLS proxy, Geyser sees our proxy's IP address as the address of ever
 
 3. Restart the server.
 
-Replace `<proxy-ip>` with the IP address your Bedrock players show up with before this change, which is our proxy's. Only add our proxy here, since Geyser takes any address in this list at its word about which IP a player has.
+Replace `<proxy-ip>` with Bloom's Reverse Proxy IP for your server's location:
+
+| Server location | Proxy IP |
+| --- | --- |
+| Ashburn, Miami, Dallas and Los Angeles | `51.81.83.252` |
+| Europe | `135.125.238.61` |
+| Singapore | `51.79.147.175` |
+
+Enter the IP address itself, not a domain. Don't add any other IP addresses to this list, as anyone connecting from a listed address can fake their IP.
 
 ---
 
