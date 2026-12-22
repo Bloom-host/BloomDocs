@@ -41,8 +41,8 @@ Once the console loads, you'll see your VPS's login prompt.
 ![VirtFusion VNC console with an arrow pointing to the login prompt](/VPS/VNC/2.png)
 
 1. Click inside the black console area so your keyboard input goes to the VPS.
-2. Type your SSH username and press Enter.
-3. Type your SSH password and press Enter.
+2. At the login prompt, type your SSH **username** and press Enter.
+3. When it asks for a password, type your SSH **password** and press Enter.
 
 :::important
 Use the same password you use to connect through SSH.
