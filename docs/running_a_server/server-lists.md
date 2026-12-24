@@ -72,7 +72,7 @@ A list can change its service name. The name your console shows when a vote arri
 ## Setting Up VotifierPlus
 
 :::note Already using NuVotifier?
-You can keep it: the lists work with both. Follow our [NuVotifier](/plugins/votifier) page for its setup, and do not install both plugins on the same server.
+You can keep it: the lists work with both. Follow our [NuVotifier](/plugins/votifier) page for its setup, then continue from [Adding Your Server to a List](#adding-your-server-to-a-list). Do not install both plugins on the same server.
 :::
 
 1. Upload the VotifierPlus and VotingPlugin `.jar` files to your `plugins` folder, then restart the server. See [installing plugins](/installing-plugins) if you need help.
@@ -111,6 +111,8 @@ Each list has Votifier settings on your server's page there. Fill them in with:
 | **Port** | `port` in `plugins/VotifierPlus/config.yml` |
 | **Token** | `default`, under `tokens`, in the same file |
 | **Public key** | The whole text of `plugins/VotifierPlus/rsa/public.key` |
+
+With NuVotifier, both files are in `plugins/Votifier` instead of `plugins/VotifierPlus`.
 
 A list asks for either the token or the public key. If it accepts both, use the token.
 
@@ -160,7 +162,13 @@ Run this in your server console, with your own Minecraft name and the service na
 votifierplus test YourName PlanetMinecraft.com
 ```
 
-If you get the reward, VotifierPlus and VotingPlugin work together. This test never leaves your server, so it does not check that the port is open.
+With NuVotifier, the command is:
+
+```text
+testvote YourName serviceName=PlanetMinecraft.com
+```
+
+If you get the reward, your vote plugins work together. This test never leaves your server, so it does not check that the port is open.
 
 ### Step 2: Test From Outside
 
@@ -178,8 +186,8 @@ Vote for your own server on each list once, and check that you get the reward.
 
 | What you see | Likely cause | What to do |
 |---|---|---|
-| Connection refused | The port is closed, or VotifierPlus uses another one | Check that the port in `config.yml` is the one open in [Ports & Connections](/ports-and-connections), then restart the server |
+| Connection refused | The port is closed, or the plugin uses another one | Check that the port in `config.yml` is the one open in [Ports & Connections](/ports-and-connections), then restart the server |
 | Connection timed out | The address is wrong, or it goes through a proxy | Use the IP address from Ports & Connections |
-| The vote is refused | The token is wrong or incomplete | Check that `TokenSupport` is `true`, then copy the token again from `config.yml` |
+| The vote is refused | The token is wrong or incomplete | With VotifierPlus, check that `TokenSupport` is `true`. Then copy the token again from `config.yml` |
 | The vote is in the console, but there is no reward | The service name does not match | Copy the name from the console into `ServiceSite` |
 | The test inside the server works, but real votes do not arrive | The list has the wrong port, token or key | Check the Votifier settings on the list |
