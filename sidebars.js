@@ -80,6 +80,7 @@ module.exports = {
                 'running_a_server/timings', // Deprecated, will be removed in a future version of Paper (https://github.com/PaperMC/Paper/discussions/10565)
                 'running_a_server/icon',
                 'running_a_server/motd',
+                'running_a_server/server-lists', // Adding a server to server lists and testing votes
                 'running_a_server/whitelist', // How to turn on whitelist for both Java and Bedrock
                 'running_a_server/nethernet', // NetherNet on supported GeyserMC and Bedrock Dedicated Server installs
                 'running_a_server/resourcepack',

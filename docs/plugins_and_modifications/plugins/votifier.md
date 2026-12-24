@@ -106,3 +106,8 @@ UseMariaDB: true
 ```
 
 Next, save both configurations and restart your server, I always recommend that you restart your server!
+
+---
+
+## Next steps
+To add your server to server lists, connect their votes and test that they arrive, see [How to Get Your Server on Server Lists](/server-lists).
