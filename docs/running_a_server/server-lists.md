@@ -116,6 +116,6 @@ You should get your reward. This only tests your plugins, not your port, so go t
 - **The list says the connection was refused or timed out:** check that the port in `config.yml` is the same one you opened in Ports & Connections, and that you restarted your server after opening it.
 - **The list says the token is wrong:** copy it again and make sure `TokenSupport` is set to `true`.
 - **The vote shows in your console, but you get no reward:** the service name doesn't match. Copy it from your console into `ServiceSite`.
-- **The test command works, but real votes don't:** check the address, port and token you gave the list.
+- **The test command works, but real votes don't:** check the address, port and token or public key you gave the list.
 
 If you are still stuck, open a ticket on our [Discord](https://discord.gg/bloom).
