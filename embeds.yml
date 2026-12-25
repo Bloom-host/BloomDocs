@@ -927,6 +927,7 @@ spc:
   aliases:
     - 'serverpackcreator'
     - 'servermaker'
+  slash-command: true
   title: 'ServerPackCreator'
   description: |+
     Follow the **Make your own server pack** part of our [Modpacks guide](https://docs.bloom.host/modpacks?modpacksource=custom#step-1-get-the-server-files) to make your own server pack from any modpack with ServerPackCreator.
