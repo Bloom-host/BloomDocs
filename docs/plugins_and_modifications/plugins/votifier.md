@@ -106,3 +106,8 @@ UseMariaDB: true
 ```
 
 Next, save both configurations and restart your server, I always recommend that you restart your server!
+
+---
+
+## Adding your server to server lists
+Once NuVotifier is running, follow our [server lists guide](/server-lists) to add your server to some lists and test your votes.
