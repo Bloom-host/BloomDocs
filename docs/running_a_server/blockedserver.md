@@ -28,7 +28,7 @@ Within this site we'll find the SHA1 hash of the wildcard domain of the servers 
 ## Why Did Mojang Block My Server?
 
 :::warning
-Do not try to avoid the block on your server by changing domains and/or IPs. Mojang is able to detect the change and will act quickly to ban your new address. Repeated offesnes might lead to service termination if requested by Mojang.
+Do not try to avoid the block on your server by changing domains and/or IPs. Mojang is able to detect the change and will act quickly to ban your new address. Repeated offenses might lead to service termination if requested by Mojang.
 :::
 
 Mojang only blocks servers for not meeting their [EULA](https://www.minecraft.net/en-us/terms). You should read their terms and make sure you have plans to address all points within. The most likely causes are: monetization, lack of moderation, and brand image misuse.
